@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politica de confidențialitate · Dulap</title>
+  <meta name="description" content="Ce date folosește aplicația Dulap, unde ajung și cum le poți șterge.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #0B0B0C; color: #F2EDE4;
+      font: 16px/1.65 Inter, system-ui, -apple-system, sans-serif;
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 72px 24px 96px; }
+    .eyebrow {
+      font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #8A8580;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500;
+      font-size: clamp(44px, 9vw, 64px); line-height: 1.05; margin: 12px 0 24px;
+    }
+    .intro { color: #B5B0A8; font-size: 17px; }
+    section { margin-top: 44px; padding-top: 24px; border-top: 1px solid #2A2A2E; }
+    h2 {
+      font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase;
+      color: #8A8580; margin: 0 0 16px;
+    }
+    p { margin: 0 0 12px; }
+    a { color: #C8A97E; }
+    footer { margin-top: 64px; color: #8A8580; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Actualizată 17 decembrie 2026</div>
+    <h1>Politica de confidențialitate</h1>
+    <p class="intro">Dulap este un dulap virtual: îți adaugi hainele din poze și primești propuneri de ținute. Mai jos explicăm ce date folosește aplicația, unde ajung și cum le poți șterge.</p>
+    <section>
+      <h2>Fără cont, totul rămâne pe telefon</h2>
+      <p>Poți folosi aplicația fără cont. În acest caz, pozele și datele despre haine stau doar pe telefonul tău, într-o bază de date locală. Decuparea fundalului și citirea culorilor se fac pe telefon, fără internet.</p>
+    </section>
+    <section>
+      <h2>Ce date păstrăm când ai cont</h2>
+      <p>Contul: adresa de email sau identificatorul primit de la Google ori Apple, dacă te conectezi cu ele.</p>
+      <p>Dulapul: pozele hainelor (originală, decupată, pe manechin, fața și spatele) și ce ai completat despre ele: denumire, categorie, culori, anotimpuri, stiluri, căldură, firmă, mărime, note.</p>
+      <p>Ținutele: favoritele și calendarul „Ce am purtat”.</p>
+      <p>Profilul: genul ales, stilurile preferate și orașul pentru vreme (cu coordonatele lui).</p>
+      <p>Datele sunt stocate în Supabase (bază de date și spațiu pentru fișiere), într-un spațiu privat: doar contul tău are acces la ele. Le folosim numai ca să îți sincronizăm dulapul între telefoane.</p>
+    </section>
+    <section>
+      <h2>Funcțiile AI: Google Gemini</h2>
+      <p>Funcțiile AI sunt opționale și merg doar cu cont. Ele trimit date către Google Gemini, prin serverul nostru, astfel:</p>
+      <p>• Etichetarea automată trimite poza hainei, ca să afle categoria, culorile și stilul.</p>
+      <p>• Manechinul AI trimite poza hainei (fața și, dacă vrei, spatele) și primește înapoi o fotografie de produs.</p>
+      <p>• Stilistul AI trimite doar etichetele hainelor (fără poze), vremea, ocazia, genul și stilurile preferate.</p>
+      <p>Google prelucrează aceste date conform propriilor condiții pentru Gemini API. Pentru unele funcții folosim nivelul gratuit, la care Google poate folosi datele trimise ca să își îmbunătățească serviciile. Dacă nu vrei asta, nu folosi funcțiile AI: restul aplicației merge fără ele.</p>
+      <p>Pe server păstrăm doar un contor al utilizărilor manechinului, pentru limita lunară.</p>
+    </section>
+    <section>
+      <h2>Vremea</h2>
+      <p>Pentru vreme, aplicația trimite către Open-Meteo numele orașului căutat sau coordonatele orașului ales. Nu folosim locația GPS a telefonului.</p>
+    </section>
+    <section>
+      <h2>Erori</h2>
+      <p>Când aplicația se blochează sau dă o eroare, poate trimite un raport tehnic către Sentry (tipul erorii, modelul telefonului, versiunea aplicației), ca să o putem repara. Rapoartele nu conțin poze, adresa de email sau datele despre haine.</p>
+    </section>
+    <section>
+      <h2>Ce nu facem</h2>
+      <p>Nu vindem datele tale, nu afișăm reclame și nu folosim instrumente de urmărire sau analiză a comportamentului.</p>
+    </section>
+    <section>
+      <h2>Ștergerea datelor</h2>
+      <p>Poți șterge oricând o haină sau o ținută; ștergerea ajunge și în cloud la următoarea sincronizare.</p>
+      <p>Din Profil → „Șterge contul” îți ștergi contul împreună cu toate pozele și datele din cloud. Datele de pe telefon dispar când dezinstalezi aplicația.</p>
+    </section>
+    <section>
+      <h2>Drepturile tale</h2>
+      <p>Conform GDPR, ai dreptul să afli ce date avem despre tine, să le corectezi, să le ștergi, să le primești într-un format portabil și să te opui prelucrării. Pentru orice cerere sau întrebare, scrie-ne la <a href="mailto:contact@dulapvirtual.app">contact@dulapvirtual.app</a>. Poți depune și o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP).</p>
+      <p>Aplicația nu se adresează copiilor sub 16 ani.</p>
+    </section>
+    <section>
+      <h2>Modificări</h2>
+      <p>Dacă schimbăm această politică, actualizăm data de mai sus și, pentru schimbările importante, te anunțăm în aplicație.</p>
+    </section>
+    <footer>Dulap · dulap virtual</footer>
+  </main>
+</body>
+</html>
